@@ -13,7 +13,7 @@
   </p>
   <p>
     <a href="https://github.com/primearijit/BeatWave/releases">
-      <img src="https://img.shields.io/github/downloads/primearijit/BeatWave/total?style=for-the-badge&color=blue" alt="Downloads">
+      <img src="https://img.shields.io/github/downloads/vortexapps67/BeatWave/total?style=for-the-badge&color=blue" alt="Downloads">
     </a>
     <a href="LICENSE">
       <img src="https://img.shields.io/github/license/primearijit/BeatWave?style=for-the-badge" alt="License">
