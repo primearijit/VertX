@@ -3,30 +3,30 @@
   <h3>BeatWave is an open-source, Liquid Glass music player for Android</h3>
 
   <p>
-    <a href="https://github.com/beatlabs790/BeatWave/releases/tag/v5.0.0">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20BEATWAVE%201.5.2-4CAF50?style=for-the-badge&logo=android&logoColor=white" alt="Download BeatWave v5.1.2">
+    <a href="https://github.com/primearijit/BeatWave/releases/tag/v6.0.0">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20BEATWAVE%201.5.2-4CAF50?style=for-the-badge&logo=android&logoColor=white" alt="Download BeatWave v6.0.0">
     </a>
   </p>
   <p>
-    <b><a href="https://github.com/beatlabs790/BeatWave/releases/tag/latest">⬇️ DOWNLOAD Latest Build.</a></b>
+    <b><a href="https://github.com/primearijit/BeatWave/releases/tag/latest">⬇️ DOWNLOAD Latest Build.</a></b>
     — Latest release. Works on Android 8.0+.
   </p>
   <p>
-    <a href="https://github.com/beatlabs790/BeatWave/releases">
-      <img src="https://img.shields.io/github/downloads/beatlabs790/BeatWave/total?style=for-the-badge&color=blue" alt="Downloads">
+    <a href="https://github.com/primearijit/BeatWave/releases">
+      <img src="https://img.shields.io/github/downloads/primearijit/BeatWave/total?style=for-the-badge&color=blue" alt="Downloads">
     </a>
     <a href="LICENSE">
-      <img src="https://img.shields.io/github/license/beatlabs790/BeatWave?style=for-the-badge" alt="License">
+      <img src="https://img.shields.io/github/license/primearijit/BeatWave?style=for-the-badge" alt="License">
     </a>
-    <a href="https://discord.gg/spbuDTePSR">
+    <a href="https://discord.gg/c2smGCY2c">
       <img src="https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord">
-    <a href="https://support-akshansh.vercel.app">
+    <a href="https://www.instagram.com/primearijit/">
       <img src="https://img.shields.io/badge/BeatWave-Website-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit BeatWave Website">
     </a>
   </p>
   <p>
-    💸 <b>UPI:</b> <code>akshanshsinha67@axl</code> &nbsp;•&nbsp;
-    🌐 <b>Website:</b> <a href="https://support-akshansh.vercel.app">support-akshansh.vercel.app</a>
+    💸 <b>UPI:</b> <code>primearijit@axl</code> &nbsp;•&nbsp;
+    🌐 <b>Website:</b> <a href="https://linktr.ee/primearijit7</a>
   </p>
 </div>
 
@@ -166,9 +166,9 @@
         </a>
         <br><br>
         <sub>
-          <a href="https://github.com/beatlabs790/BeatWave/issues">🐞 Report Bugs</a> &nbsp;•&nbsp;
-          <a href="https://github.com/beatlabs790/BeatWave/discussions">💬 Discussions</a> &nbsp;•&nbsp;
-          <a href="https://github.com/beatlabs790/BeatWave/releases">🚀 Releases</a>
+          <a href="https://github.com/primearijit/BeatWave/issues">🐞 Report Bugs</a> &nbsp;•&nbsp;
+          <a href="https://github.com/primearijit/BeatWave/discussions">💬 Discussions</a> &nbsp;•&nbsp;
+          <a href="https://github.com/primearijit/BeatWave/releases">🚀 Releases</a>
         </sub>
       </td>
     </tr>
@@ -181,7 +181,7 @@
 
   <h2>🙏 Credits</h2>
 
-  <p>BeatWave is developed and maintained by <a href="https://github.com/vortexapps67">Vortex Apps</a>. See <a href="https://support-akshansh.vercel.app">support-akshansh.vercel.app</a> for support.</p>
+  <p>BeatWave is developed and maintained by <a href="https://github.com/primearijit">ARIJIT</a>. See <a href="https://www.instagram.com/primearijit/">https://www.instagram.com/primearijit/</a> for support.</p>
 
   <table border="0" cellpadding="10" cellspacing="0" width="90%">
     <tr valign="top">
