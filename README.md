@@ -21,7 +21,7 @@
     <a href="https://discord.gg/c2smGCY2c">
       <img src="https://img.shields.io/badge/Discord-Join%20Us-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Join Discord">
     <a href="https://www.instagram.com/primearijit/">
-      <img src="https://img.shields.io/badge/BeatWave-Website-8A2BE2?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit BeatWave Website">
+      <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Visit BeatWave Website">
     </a>
   </p>
   <p>
