@@ -3,8 +3,8 @@
   <h3>Vertx is an open-source, Liquid Glass music player for Android</h3>
 
   <p>
-    <a href="https://github.com/primearijit/Vertx/releases/tag/v7.8.4/Vertx-v7.8.4">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20Vertx%207.8.4-4CAF50?style=for-the-badge&logo=android&logoColor=white" alt="Download Vertx 7.8.4">
+    <a href="https://github.com/primearijit/Vertx/releases/tag/v1.7.0/Vertx-v1.7.0">
+      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20Vertx%201.7.0-4CAF50?style=for-the-badge&logo=android&logoColor=white" alt="Download Vertx 1.7.0">
     </a>
   </p>
   <p>
@@ -15,9 +15,9 @@
 
 | Device | Download |
 |---|---|
-| 📱 Most Android phones & tablets | [**[Vertx-v7.8.4.apk](https://github.com/primearijit/Vertx/releases/download/v7.8.4/Vertx-v7.8.4.apk)**] |
-| 📺 Android TV devices | [**[Vertx-TV-v7.8.4.apk](https://github.com/primearijit/Vertx/releases/download/v7.8.4/Vertx-TV-v7.8.4.apk)**]|
-| ⚡ Low-end Android phones | [**[Vertx-Lite-v7.8.4.apk](https://github.com/primearijit/Vertx/releases/download/v7.8.4/Vertx-Lite-v7.8.4.apk)**]
+| 📱 Most Android phones & tablets | [**[Vertx-v1.7.0.apk](https://github.com/primearijit/Vertx/releases/download/v1.7.0/Vertx-v1.7.0.apk)**] |
+| ⚡ Low-end Android phones | [**[Vertx-Lite-v1.7.0.apk](https://github.com/primearijit/Vertx/releases/download/v1.7.0/Vertx-Lite-v1.7.0.apk)**]
+| 📺 Android TV devices [outdated] | [**[Vertx-TV-v1.6.8.apk](https://github.com/primearijit/Vertx/releases/download/v1.6.8/Vertx-TV-v1.6.8.apk)**]|
 
   <h3>📸 Screenshots</h3>
   <div>
