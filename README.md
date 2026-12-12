@@ -4,7 +4,7 @@
 
   <p>
     <a href="https://github.com/primearijit/Vertx/releases/tag/v1.7.0/Vertx-v1.7.0">
-      <img src="https://img.shields.io/badge/%E2%AC%87%EF%B8%8F%20DOWNLOAD%20Vertx%201.7.0-4CAF50?style=for-the-badge&logo=android&logoColor=white" alt="Download Vertx 1.7.0">
+      <img src="https://img.shields.io/badge/%F0%9F%94%B5_DOWNLOAD_VARIANTS_1.7.0_%F0%9F%94%B5-FF6D00?style=for-the-badge&logo=android&logoColor=white">
     </a>
   </p>
   <p>
@@ -14,13 +14,17 @@
   </body>
 
 | Device | Download |
-|---|---|
-| 📱 Most Android phones & tablets | [**[Vertx-v1.7.0.apk](https://github.com/primearijit/Vertx/releases/download/v1.7.0/Vertx-v1.7.0.apk)**] |
-| ⚡ Low-end Android phones | [**[Vertx-Lite-v1.7.0.apk](https://github.com/primearijit/Vertx/releases/download/v1.7.0/Vertx-Lite-v1.7.0.apk)**]
-| 📺 Android TV devices [outdated] | [**[Vertx-TV-v1.6.8.apk](https://github.com/primearijit/Vertx/releases/download/v1.6.8/Vertx-TV-v1.6.8.apk)**]|
+|:---|:---:|
+| 📱 **Most Android phones & tablets** | <a href="https://github.com/primearijit/VertX/releases/download/v1.7.0/Vertx-v1.7.0.apk"><img src="https://img.shields.io/badge/⬇_DOWNLOAD-8FCB86?style=for-the-badge&logo=android&logoColor=white" alt="Download"></a> |
+| ⚡ **Low-end Android phones** | <a href="https://github.com/primearijit/VertX/releases/download/v1.7.0/Vertx-Lite-v1.7.0.apk"><img src="https://img.shields.io/badge/⬇_DOWNLOAD-B39DDB?style=for-the-badge&logo=android&logoColor=white" alt="Download"></a> |
+| 📺 **Android TV devices** | <a href="https://github.com/primearijit/VertX/releases/download/v1.6.8/Vertx-TV-v1.6.8.apk"><img src="https://img.shields.io/badge/⬇_DOWNLOAD-29B6F6?style=for-the-badge&logo=android&logoColor=white" alt="Download"></a> |
 
-  <h3>📸 Screenshots</h3>
   <div>
+    <br>
+    <img src="docs/screenshots/Promo.png" width=85% alt="Vertx tagline"
+
+  </div>    
+  <h3> 📸 Screenshots</h3>
     <br>
     <img src="docs/screenshots/Screenshot_20260802_205427_Convx-portrait.png" width="30%" alt="Vertx music player search screen with frosted glass UI">
     <img src="docs/screenshots/mobile%20%283%29-portrait.png" width="30%" alt="Vertx Liquid Glass music player UI showing the frosted player screen">
