@@ -1,5 +1,15 @@
-﻿*.js linguist-vendored
+# Exclude non-Kotlin languages from GitHub language stats
+*.js linguist-vendored
+*.mjs linguist-vendored
+*.cjs linguist-vendored
+*.jsx linguist-vendored
+*.ts linguist-vendored
+*.tsx linguist-vendored
 *.html linguist-vendored
+*.htm linguist-vendored
 *.cpp linguist-vendored
+*.cc linguist-vendored
+*.cxx linguist-vendored
 *.c linguist-vendored
 *.h linguist-vendored
+*.hpp linguist-vendored
