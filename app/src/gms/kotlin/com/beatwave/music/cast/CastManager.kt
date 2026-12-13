@@ -1,4 +1,4 @@
-package com.beatwave.music.cast
+package com.vertx.music.cast
 
 import android.content.Context
 import androidx.media3.cast.CastPlayer

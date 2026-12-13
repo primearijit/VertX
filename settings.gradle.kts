@@ -24,7 +24,7 @@ dependencyResolutionManagement {
 //     id("org.gradle.toolchains.foojay-resolver-convention") version("1.0.0")
 // }
 
-rootProject.name = "beatwave"
+rootProject.name = "vertx"
 include(":app")
 include(":canvas")
 include(":innertube")

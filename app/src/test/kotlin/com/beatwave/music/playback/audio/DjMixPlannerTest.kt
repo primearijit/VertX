@@ -1,6 +1,6 @@
-package com.beatwave.music.playback.audio
+package com.vertx.music.playback.audio
 
-import com.beatwave.music.playback.dj.BeatGrid
+import com.vertx.music.playback.dj.BeatGrid
 import org.junit.Assert.assertEquals
 import org.junit.Test
 

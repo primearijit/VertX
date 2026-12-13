@@ -55,5 +55,5 @@ jobs:
       - name: Upload Signed APK
         uses: actions/upload-artifact@v4
         with:
-          name: beatwave-gms-nightly
+          name: vertx-gms-nightly
           path: app/build/outputs/apk/universalGms/release/*.apk

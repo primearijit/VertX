@@ -1,6 +1,6 @@
-package com.beatwave.music.betterlyrics
+package com.vertx.music.betterlyrics
 
-import com.beatwave.music.betterlyrics.models.TTMLResponse
+import com.vertx.music.betterlyrics.models.TTMLResponse
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.engine.cio.CIO

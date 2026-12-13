@@ -1,4 +1,4 @@
-package com.beatwave.music.canvas
+package com.vertx.music.canvas
 
 import kotlinx.coroutines.runBlocking
 import org.junit.Assert.assertEquals

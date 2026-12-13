@@ -1,4 +1,4 @@
-package com.beatwave.music.ui.component
+package com.vertx.music.ui.component
 
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.runtime.Composable
@@ -20,7 +20,7 @@ fun CastButton(
 fun openCastPicker(
     context: android.content.Context,
     menuState: MenuState,
-    playerConnection: com.beatwave.music.playback.PlayerConnection?,
+    playerConnection: com.vertx.music.playback.PlayerConnection?,
 ) {
     // No-op: Cast not available in FOSS build
 }

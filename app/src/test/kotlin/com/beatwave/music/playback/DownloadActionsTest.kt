@@ -1,4 +1,4 @@
-package com.beatwave.music.playback
+package com.vertx.music.playback
 
 import androidx.media3.exoplayer.offline.Download
 import org.junit.Assert.assertFalse

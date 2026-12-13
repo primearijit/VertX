@@ -3,7 +3,7 @@
  * Licensed under GPL-3.0 | See git history for contributors
  */
 
-package com.beatwave.music.musixmatch
+package com.vertx.music.musixmatch
 
 import android.content.Context
 import io.ktor.client.HttpClient

@@ -1,4 +1,4 @@
-package com.beatwave.music.betterlyrics.models
+package com.vertx.music.betterlyrics.models
 
 import kotlinx.serialization.Serializable
 

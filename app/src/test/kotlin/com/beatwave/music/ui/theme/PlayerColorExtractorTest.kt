@@ -1,4 +1,4 @@
-package com.beatwave.music.ui.theme
+package com.vertx.music.ui.theme
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

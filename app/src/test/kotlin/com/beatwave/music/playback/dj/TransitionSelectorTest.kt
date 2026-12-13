@@ -1,6 +1,6 @@
-package com.beatwave.music.playback.dj
+package com.vertx.music.playback.dj
 
-import com.beatwave.music.playback.audio.DjMixTier
+import com.vertx.music.playback.audio.DjMixTier
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNotEquals
 import org.junit.Test

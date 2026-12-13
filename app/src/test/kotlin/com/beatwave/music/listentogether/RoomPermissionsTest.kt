@@ -1,4 +1,4 @@
-package com.beatwave.music.listentogether
+package com.vertx.music.listentogether
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

@@ -1,12 +1,12 @@
-# 🤝 Contributing to BeatWave
+# 🤝 Contributing to Vertx
 
-Thanks for considering a contribution to **BeatWave**. This document is the real, current process — if something here goes stale, please send a PR fixing it rather than adding a second guide.
+Thanks for considering a contribution to **Vertx**. This document is the real, current process — if something here goes stale, please send a PR fixing it rather than adding a second guide.
 
 ## 🛠️ Project Layout
 
-BeatWave is a single Android Studio project (Gradle multi-module). The pieces you'll actually touch:
+Vertx is a single Android Studio project (Gradle multi-module). The pieces you'll actually touch:
 
-* **`app/`** — the app itself. Compose UI lives under `app/src/main/kotlin/com/beatwave/music/ui/`, screens under `ui/screens/`, `viewmodels/` per screen, navigation wired in `ui/screens/NavigationBuilder.kt`.
+* **`app/`** — the app itself. Compose UI lives under `app/src/main/kotlin/com/vertx/music/ui/`, screens under `ui/screens/`, `viewmodels/` per screen, navigation wired in `ui/screens/NavigationBuilder.kt`.
 * **`ui/component/GlassEffect.kt`** + **`ui/component/backdrop/`** — the Liquid Glass system (a vendored, source-included copy of [Kyant0/backdrop](https://github.com/Kyant0/backdrop)). `Modifier.liquidGlass(...)` is the entry point most UI code needs; see the doc comment on `GlassCircleButton` for a worked example of a glass surface sampling a local backdrop.
 * **`innertube/`** — the unofficial YouTube Music (InnerTube) API client, kept independent of the app module.
 * Other top-level modules (`kugou`, `lrclib`, `kizzy`, `lastfm`, `betterlyrics`, `simpmusic`, `youlyplus`, `shazamkit`, `spotify`, ...) are individually-scoped integrations — a lyrics/Discord-RPC/Last.fm provider, etc. Keep changes to one of these scoped to that module.
@@ -31,7 +31,7 @@ BeatWave is a single Android Studio project (Gradle multi-module). The pieces yo
 
 ## 🐞 Reporting Bugs
 
-Open an [issue](https://github.com/beatlabs790/BeatWave/issues) with repro steps, your Android version/device, and `adb logcat` output if it's a crash. For anything real-time (playback glitches, Listen Together sync), a screen recording helps a lot.
+Open an [issue](https://github.com/beatlabs790/Vertx/issues) with repro steps, your Android version/device, and `adb logcat` output if it's a crash. For anything real-time (playback glitches, Listen Together sync), a screen recording helps a lot.
 
 ## 💬 Questions
 

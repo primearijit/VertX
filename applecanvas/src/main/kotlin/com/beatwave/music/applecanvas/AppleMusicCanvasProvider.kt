@@ -1,12 +1,12 @@
 /**
- * BeatWave Project (C) 2026
+ * Vertx Project (C) 2026
  * Licensed under GPL-3.0 | See git history for contributors
  */
 // Ported from vivizzz007/vivi-music (https://github.com/vivizzz007/vivi-music), GPL-3.0.
 
-package com.beatwave.music.applecanvas
+package com.vertx.music.applecanvas
 
-import com.beatwave.music.canvas.CanvasArtwork
+import com.vertx.music.canvas.CanvasArtwork
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.engine.okhttp.OkHttp

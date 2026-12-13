@@ -3,7 +3,7 @@
  * Licensed under GPL-3.0 | See git history for contributors
  */
 
-package com.beatwave.music.ui.component
+package com.vertx.music.ui.component
 
 import android.widget.Toast
 import androidx.compose.foundation.Image
@@ -34,10 +34,10 @@ import androidx.mediarouter.media.MediaRouteSelector
 import androidx.mediarouter.media.MediaRouter
 import com.google.android.gms.cast.CastMediaControlIntent
 import com.google.android.gms.cast.framework.CastContext
-import com.beatwave.music.LocalPlayerConnection
-import com.beatwave.music.R
-import com.beatwave.music.constants.EnableGoogleCastKey
-import com.beatwave.music.utils.rememberPreference
+import com.vertx.music.LocalPlayerConnection
+import com.vertx.music.R
+import com.vertx.music.constants.EnableGoogleCastKey
+import com.vertx.music.utils.rememberPreference
 import timber.log.Timber
 
 /**
@@ -220,7 +220,7 @@ private fun updateRoutes(
 @Composable
 fun LiveCastPickerSheet(
     context: android.content.Context,
-    castHandler: com.beatwave.music.playback.CastConnectionHandler,
+    castHandler: com.vertx.music.playback.CastConnectionHandler,
     onDismiss: () -> Unit,
 ) {
     var availableRoutes by remember { mutableStateOf<List<MediaRouter.RouteInfo>>(emptyList()) }
@@ -279,7 +279,7 @@ fun LiveCastPickerSheet(
 fun openCastPicker(
     context: android.content.Context,
     menuState: MenuState,
-    playerConnection: com.beatwave.music.playback.PlayerConnection?,
+    playerConnection: com.vertx.music.playback.PlayerConnection?,
 ) {
     val castHandler = playerConnection?.service?.castConnectionHandler ?: return
 

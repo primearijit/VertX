@@ -1,4 +1,4 @@
-package com.beatwave.music.playback.dj
+package com.vertx.music.playback.dj
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

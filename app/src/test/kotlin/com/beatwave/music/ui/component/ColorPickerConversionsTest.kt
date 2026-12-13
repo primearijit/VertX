@@ -1,4 +1,4 @@
-package com.beatwave.music.ui.component
+package com.vertx.music.ui.component
 
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.toArgb

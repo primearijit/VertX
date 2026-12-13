@@ -2,7 +2,7 @@
  * Convx Project (C) 2026
  * Licensed under GPL-3.0 | See git history for contributors
  */
-package com.beatwave.music.ui.component
+package com.vertx.music.ui.component
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertFalse

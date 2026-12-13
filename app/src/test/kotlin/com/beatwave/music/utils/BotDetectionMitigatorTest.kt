@@ -1,4 +1,4 @@
-package com.beatwave.music.utils
+package com.vertx.music.utils
 
 import org.junit.Assert.assertFalse
 import org.junit.Assert.assertTrue

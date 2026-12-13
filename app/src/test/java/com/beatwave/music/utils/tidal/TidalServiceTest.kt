@@ -1,4 +1,4 @@
-package com.beatwave.music.utils.tidal
+package com.vertx.music.utils.tidal
 
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertNull

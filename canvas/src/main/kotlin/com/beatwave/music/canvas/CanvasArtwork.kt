@@ -1,4 +1,4 @@
-package com.beatwave.music.canvas
+package com.vertx.music.canvas
 
 import kotlinx.serialization.SerialName
 import kotlinx.serialization.Serializable

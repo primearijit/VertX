@@ -1,4 +1,4 @@
-package com.beatwave.music.playback
+package com.vertx.music.playback
 
 import android.content.Context
 import android.net.Uri
@@ -18,9 +18,9 @@ import com.google.android.gms.cast.framework.SessionManager
 import com.google.android.gms.cast.framework.SessionManagerListener
 import com.google.android.gms.cast.framework.media.RemoteMediaClient
 import com.google.android.gms.common.images.WebImage
-import com.beatwave.music.extensions.metadata
-import com.beatwave.music.models.MediaMetadata as AppMediaMetadata
-import com.beatwave.music.ui.utils.resize
+import com.vertx.music.extensions.metadata
+import com.vertx.music.models.MediaMetadata as AppMediaMetadata
+import com.vertx.music.ui.utils.resize
 import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job

@@ -64,5 +64,5 @@ jobs:
       - name: Upload APK Artifact
         uses: actions/upload-artifact@v4
         with:
-          name: beatwave-gms-release
+          name: vertx-gms-release
           path: app/build/outputs/apk/universalGms/release/*.apk

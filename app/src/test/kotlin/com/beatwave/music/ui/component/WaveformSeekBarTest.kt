@@ -1,4 +1,4 @@
-package com.beatwave.music.ui.component
+package com.vertx.music.ui.component
 
 import org.junit.Assert.assertArrayEquals
 import org.junit.Assert.assertEquals

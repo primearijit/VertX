@@ -1,4 +1,4 @@
-package com.beatwave.music.artistvideo
+package com.vertx.music.artistvideo
 
 import android.view.TextureView
 import android.view.ViewGroup

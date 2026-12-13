@@ -1,4 +1,4 @@
-package com.beatwave.music.betterlyrics
+package com.vertx.music.betterlyrics
 
 import org.w3c.dom.Element
 import org.w3c.dom.Node

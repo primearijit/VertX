@@ -37,12 +37,12 @@ plugins {
 }
 
 android {
-    namespace = "com.beatwave.music"
+    namespace = "com.vertx.music"
     compileSdk = 37
     ndkVersion = "27.0.12077973"
 
     defaultConfig {
-        applicationId = "com.beatwave.music"
+        applicationId = "com.vertx.music"
         minSdk = 26
         targetSdk = 36
         versionCode = appVersionCode
@@ -59,31 +59,30 @@ android {
         buildConfigField("String", "LASTFM_SECRET", "\"$lastFmSecret\"")
 
         // Supabase configurations from .env, local.properties, or environment variables
-        val supabaseUrl = envProperties.getProperty("SUPABASE_URL") 
-            ?: localProperties.getProperty("SUPABASE_URL") 
-            ?: System.getenv("SUPABASE_URL") 
-            ?: "https://urltgenawxcpmxuyeuod.supabase.co"
+        val supabaseUrl = envProperties.getProperty("SUPABASE_URL")
+            ?: localProperties.getProperty("SUPABASE_URL")
+            ?: System.getenv("SUPABASE_URL")
+            ?: "https://yxpmdqmpuriiizbelmjw.supabase.co"
 
-        val supabasePublishableKey = envProperties.getProperty("SUPABASE_PUBLISHABLE_KEY") 
-            ?: localProperties.getProperty("SUPABASE_PUBLISHABLE_KEY") 
-            ?: System.getenv("SUPABASE_PUBLISHABLE_KEY") 
-            ?: "sb_publishable_FUbuyV6Pw9vlNqcPV_qTOA_9uzt4YNi"
+        val supabasePublishableKey = envProperties.getProperty("SUPABASE_PUBLISHABLE_KEY")
+            ?: localProperties.getProperty("SUPABASE_PUBLISHABLE_KEY")
+            ?: System.getenv("SUPABASE_PUBLISHABLE_KEY")
+            ?: "sb_publishable_rJJXo-qFvCCP-ake8F6kpw_wVNFSFbf"
 
-        val supabaseSecretKey = envProperties.getProperty("SUPABASE_SECRET_KEY") 
-            ?: localProperties.getProperty("SUPABASE_SECRET_KEY") 
-            ?: System.getenv("SUPABASE_SECRET_KEY") 
+        val supabaseSecretKey = envProperties.getProperty("SUPABASE_SECRET_KEY")
+            ?: localProperties.getProperty("SUPABASE_SECRET_KEY")
+            ?: System.getenv("SUPABASE_SECRET_KEY")
             ?: ""
 
-        val supabaseJwksUrl = envProperties.getProperty("SUPABASE_JWKS_URL") 
-            ?: localProperties.getProperty("SUPABASE_JWKS_URL") 
-            ?: System.getenv("SUPABASE_JWKS_URL") 
-            ?: "https://urltgenawxcpmxuyeuod.supabase.co/auth/v1/.well-known/jwks.json"
+        val supabaseJwksUrl = envProperties.getProperty("SUPABASE_JWKS_URL")
+            ?: localProperties.getProperty("SUPABASE_JWKS_URL")
+            ?: System.getenv("SUPABASE_JWKS_URL")
+            ?: "https://yxpmdqmpuriiizbelmjw.supabase.co/auth/v1/.well-known/jwks.json"
 
         buildConfigField("String", "SUPABASE_URL", "\"$supabaseUrl\"")
         buildConfigField("String", "SUPABASE_PUBLISHABLE_KEY", "\"$supabasePublishableKey\"")
-        buildConfigField("String", "SUPABASE_SECRET_KEY", "\"$supabaseSecretKey\"")
         buildConfigField("String", "SUPABASE_JWKS_URL", "\"$supabaseJwksUrl\"")
-
+        buildConfigField("String", "SUPABASE_SECRET_KEY", "\"$supabaseSecretKey\"")
 //add nightly build label support
         val isNightly = project.hasProperty("nightly") && project.property("nightly") == "true"
         buildConfigField("Boolean", "IS_NIGHTLY", isNightly.toString())
@@ -92,7 +91,7 @@ android {
         val nightlyRun = (project.findProperty("nightlyRun") as String?)?.toIntOrNull() ?: 0
         buildConfigField("int", "NIGHTLY_RUN", nightlyRun.toString())
     }
-    
+
 
     flavorDimensions += listOf("abi", "variant")
     productFlavors {
@@ -108,7 +107,7 @@ android {
             dimension = "variant"
             buildConfigField("Boolean", "CAST_AVAILABLE", "true")
         }
-        
+
         create("universal") {
             dimension = "abi"
             buildConfigField("String", "ARCHITECTURE", "\"universal\"")
@@ -122,11 +121,6 @@ android {
             dimension = "abi"
             buildConfigField("String", "ARCHITECTURE", "\"armeabi\"")
             ndk { abiFilters.add("armeabi-v7a") }
-        }
-        create("x86") {
-            dimension = "abi"
-            buildConfigField("String", "ARCHITECTURE", "\"x86\"")
-            ndk { abiFilters.add("x86") }
         }
         create("x86_64") {
             dimension = "abi"
@@ -183,13 +177,11 @@ android {
                 getDefaultProguardFile("proguard-android-optimize.txt"),
                 "proguard-rules.pro"
             )
-            buildConfigField("String", "ARCHITECTURE", "\"release\"")
         }
         debug {
             applicationIdSuffix = ".debug"
             isDebuggable = true
             signingConfig = signingConfigs.getByName("debug")
-            buildConfigField("String", "ARCHITECTURE", "\"debug\"")
         }
     }
 
@@ -433,3 +425,4 @@ tasks.register("bumpVersion") {
         println("  git push && git push --tags   # tag push triggers release.yml")
     }
 }
+

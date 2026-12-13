@@ -1,4 +1,4 @@
-package com.beatwave.music.ui.component
+package com.vertx.music.ui.component
 
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Column
@@ -22,7 +22,7 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import androidx.mediarouter.media.MediaRouter
-import com.beatwave.music.R
+import com.vertx.music.R
 
 @Composable
 fun CastPickerSheet(

@@ -1,4 +1,4 @@
-package com.beatwave.music.cast
+package com.vertx.music.cast
 
 /**
  * Stub CastOptionsProvider for F-Droid builds.

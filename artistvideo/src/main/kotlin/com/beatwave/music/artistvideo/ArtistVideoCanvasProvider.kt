@@ -1,4 +1,4 @@
-package com.beatwave.music.artistvideo
+package com.vertx.music.artistvideo
 
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body

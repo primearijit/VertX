@@ -1,6 +1,6 @@
-package com.beatwave.music.vivimusiccanvas
+package com.vertx.music.vivimusiccanvas
 
-import com.beatwave.music.canvas.CanvasArtwork
+import com.vertx.music.canvas.CanvasArtwork
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
 import io.ktor.client.engine.okhttp.OkHttp

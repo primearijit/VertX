@@ -1,4 +1,4 @@
-package com.beatwave.music.canvas
+package com.vertx.music.canvas
 
 import io.ktor.client.HttpClient
 import io.ktor.client.call.body
